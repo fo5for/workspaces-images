@@ -2,7 +2,7 @@
 set -ex
 
 # Install
-if [[ "${DISTRO}" == @(oracle8|rockylinux9|rockylinux8|oracle9|rhel9|almalinux9|almalinux8|fedora42|fedora43) ]]; then
+if [[ "${DISTRO}" == @(oracle8|rockylinux9|rockylinux8|oracle9|rhel9|almalinux9|almalinux8|fedora42|fedora43|fedora44|fedora45) ]]; then
   dnf install -y thunderbird
   if [ -z ${SKIP_CLEAN+x} ]; then
     dnf clean all
@@ -41,7 +41,7 @@ Pin-Priority: 1001
 fi
 
 # Desktop icon
-if [[ "${DISTRO}" == @(fedora42|fedora43) ]]; then
+if [[ "${DISTRO}" == @(fedora42|fedora43|fedora44|fedora45) ]]; then
   cp /usr/share/applications/net.thunderbird.Thunderbird.desktop $HOME/Desktop/
   chmod +x $HOME/Desktop/net.thunderbird.Thunderbird.desktop
 elif [[ "${DISTRO}" == "opensuse" ]]; then

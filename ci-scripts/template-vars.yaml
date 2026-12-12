@@ -549,6 +549,34 @@ multiImages:
       - src/ubuntu/install/cleanup/**
       - src/ubuntu/install/chromium/**
       - src/ubuntu/install/slack/**
+  - name: fedora-44-desktop
+    runset: set-a
+    singleapp: false
+    base: core-fedora-44
+    dockerfile: dockerfile-kasm-fedora-44-desktop
+    changeFiles:
+      - dockerfile-kasm-fedora-44-desktop
+      - src/oracle/install/**
+      - src/ubuntu/install/thunderbird/**
+      - src/ubuntu/install/remmina/**
+      - src/ubuntu/install/firefox/**
+      - src/ubuntu/install/cleanup/**
+      - src/ubuntu/install/chromium/**
+      - src/ubuntu/install/slack/**
+  - name: fedora-45-desktop
+    runset: set-a
+    singleapp: false
+    base: core-fedora-45
+    dockerfile: dockerfile-kasm-fedora-45-desktop
+    changeFiles:
+      - dockerfile-kasm-fedora-45-desktop
+      - src/oracle/install/**
+      - src/ubuntu/install/thunderbird/**
+      - src/ubuntu/install/remmina/**
+      - src/ubuntu/install/firefox/**
+      - src/ubuntu/install/cleanup/**
+      - src/ubuntu/install/chromium/**
+      - src/ubuntu/install/slack/**
   - name: kali-rolling-desktop
     runset: set-b
     singleapp: false
